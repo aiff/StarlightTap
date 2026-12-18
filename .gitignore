@@ -1,0 +1,44 @@
+# Unity 生成缓存（可再生，体积巨大）
+Library/
+Temp/
+Logs/
+obj/
+Build/
+Builds/
+MemoryCaptures/
+UserSettings/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 项目内部数据（非源码）
+.workbuddy/
+.workbuddy-ai/
+.trae/
+
+# 旧设计归档（非当前作品）
+_Archive_OldDesign/
+
+# 临时截图
+screenshot_cockpit.png
+agten.txt
+
+# 构建产物（APK 通过 GitHub Release 发布，不入库）
+*.apk
+*.aab

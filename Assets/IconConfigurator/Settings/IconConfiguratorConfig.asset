@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8db478ada19bb73408c92407695dba14, type: 3}
+  m_Name: IconConfiguratorConfig
+  m_EditorClassIdentifier: 
+  m_lastMode: 1
+  m_previewYaw: 37
+  m_manual:
+    m_layers:
+    - m_layerKind: 0
+      m_assetGuid: 9057587901f86ed4f84832b04e4e9f64
+      m_assetPath: Assets/IconConfigurator/Imported/background_ec7922b8.png
+      m_originalFileName: 5914fe42d4d5cc3dbaf46a7303dc36c0.jpg
+      m_contentHash: ec7922b8f4fb8dacbde6807008c5a5802f05ef9ade99770351e9f35cd40c0b15
+      m_displayName: Background
+      m_sourceWidth: 512
+      m_sourceHeight: 512
+    - m_layerKind: 1
+      m_assetGuid: 
+      m_assetPath: 
+      m_originalFileName: 
+      m_contentHash: 
+      m_displayName: Foreground1
+      m_sourceWidth: 0
+      m_sourceHeight: 0
+  m_aiSplit:
+    m_flatSource:
+      m_layerKind: 3
+      m_assetGuid: be9384ab89051834ba169d27ed1e827e
+      m_assetPath: Assets/IconConfigurator/Imported/flatsource_ceb56d58.png
+      m_originalFileName: "\u5FAE\u4FE1\u56FE\u7247_2026-12-15_115346_490.jpg"
+      m_contentHash: ceb56d58b4025ce9a2b7dd044cbae150a5661eef9c87b0f56298cb11a31509d3
+      m_displayName: "\u5FAE\u4FE1\u56FE\u7247_2026-12-15_115346_490"
+      m_sourceWidth: 512
+      m_sourceHeight: 512
+    m_background:
+      m_layerKind: 0
+      m_assetGuid: 0a72375d848e48a4fae51b3829a01fbe
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/layers/background.png
+      m_originalFileName: 59c2ed2e88ac4061b0fb12770ace5e61~tplv-4it0e6nqdp-png.png
+      m_contentHash: ee1b5381e1a6c4c479cf2fa35f37c88e
+      m_displayName: Background
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+    m_foreground1:
+      m_layerKind: 1
+      m_assetGuid: bbe0017ac46f28c4d8654d5f7cac5777
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/layers/foreground1.png
+      m_originalFileName: 3c60ab2aabaa41f083b036db04ce9669~tplv-4it0e6nqdp-png.png
+      m_contentHash: c36cd9a17251c2353f2ba64ab1dce6ff
+      m_displayName: Foreground1
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+    m_foreground2:
+      m_layerKind: 2
+      m_assetGuid: 
+      m_assetPath: 
+      m_originalFileName: 
+      m_contentHash: 
+      m_displayName: 
+      m_sourceWidth: 0
+      m_sourceHeight: 0
+    m_hasAcceptedTerms: 1
+    m_status: 3
+    m_errorMessage: 
+    m_errorType: 0
+    m_taskId: d9488443-fc97-4b56-851d-86e3961e30a5
+    m_requestId: 
+    m_modelVersion: 
+    m_generatedAt: 2026-12-15T03:58:17.8921566Z
+    m_generatedLayers:
+    - m_layerKind: 0
+      m_assetGuid: 0a72375d848e48a4fae51b3829a01fbe
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/layers/background.png
+      m_originalFileName: 59c2ed2e88ac4061b0fb12770ace5e61~tplv-4it0e6nqdp-png.png
+      m_contentHash: ee1b5381e1a6c4c479cf2fa35f37c88e
+      m_displayName: Background
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+    - m_layerKind: 1
+      m_assetGuid: bbe0017ac46f28c4d8654d5f7cac5777
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/layers/foreground1.png
+      m_originalFileName: 3c60ab2aabaa41f083b036db04ce9669~tplv-4it0e6nqdp-png.png
+      m_contentHash: c36cd9a17251c2353f2ba64ab1dce6ff
+      m_displayName: Foreground1
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+    m_generatedSdfs:
+    - m_layerKind: 0
+      m_assetGuid: 822a4222d00e4424eaad1d2f9db974bf
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/sdf/background.png
+      m_originalFileName: 0501e5cb2f324c858c5d7419b5335977~tplv-4it0e6nqdp-png.png
+      m_contentHash: 7ad00efff941837f0f74566122113b5d
+      m_displayName: Background
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+    - m_layerKind: 1
+      m_assetGuid: 7b470bb7fae49bf4181879f4e8fcfa7f
+      m_assetPath: Assets/IconConfigurator/Generated/15e75717216b099468ce821ebfb9d4f4/ai-split/d9488443-fc97-4b56-851d-86e3961e30a5/sdf/foreground1.png
+      m_originalFileName: e7b97a85807a4b27a7720095c4fc2387~tplv-4it0e6nqdp-png.png
+      m_contentHash: 13c3ab3732e23377ace51f78c1cded00
+      m_displayName: Foreground1
+      m_sourceWidth: 1024
+      m_sourceHeight: 1024
+  m_localizations:
+  - m_localeCode: en-US
+    m_appName: 
+    m_isDefault: 1
+    m_canRemove: 0
