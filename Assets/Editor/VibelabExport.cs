@@ -16,8 +16,16 @@ public static class VibelabExport
         PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
         PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
 
-        // Android 图形 API 只留 OpenGLES3（D3D11 是 Windows 专用，会导致导出失败）
-        PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { UnityEngine.Rendering.GraphicsDeviceType.OpenGLES3 });
+        // 画面/UI 按 1920x1080 横屏设计：不锁横屏时 PICO 2D 面板按竖屏给窗口，UI 会被挤成一团
+        PlayerSettings.defaultScreenWidth = 1920;
+        PlayerSettings.defaultScreenHeight = 1080;
+        PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
+
+        // 对齐旧版 build48：OptimizeSize 减少代码量；stripping 保持 Low 规避 linker OOM
+        PlayerSettings.SetIl2CppCodeGeneration(NamedBuildTarget.Android, Il2CppCodeGeneration.OptimizeSize);
+
+        // Android 图形 API：交给自动选择（PICO OS 6 的 XR 运行时强依赖 Vulkan，强制 GLES3 会导致系统服务崩溃）
+        PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, true);
 
         // 显式注册本机 JDK/SDK/NDK（模块未完整注册时手动指定）
         string player = @"D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer";
@@ -54,20 +62,8 @@ public static class VibelabExport
             Debug.Log("[VibelabExport] JDK 注册: " + player + @"\OpenJDK");
         }
 
-        string exportPath = @"D:\vibelab-export\StarlightTap";
-        // Unity 6 要求目标路径不存在（它自己创建目录并导出 Gradle 工程）
-        if (System.IO.Directory.Exists(exportPath))
-        {
-            Debug.Log("[VibelabExport] 清空旧导出目录: " + exportPath);
-            System.IO.Directory.Delete(exportPath, true);
-        }
-        else if (System.IO.File.Exists(exportPath))
-        {
-            Debug.Log("[VibelabExport] 删除旧 APK 文件: " + exportPath);
-            System.IO.File.Delete(exportPath);
-        }
-
-        // Export Project 由 Unity GUI 的 Build Settings 勾选框控制（无头 API 在 Unity 6 已变更）
+        string exportPath = @"D:\newqiche\Myvr\StarlightTap_v4.apk";
+        // 测试阶段直接产出 APK 文件（Gradle 工程导出后续走 GUI）
 
         var options = new BuildPlayerOptions
         {
