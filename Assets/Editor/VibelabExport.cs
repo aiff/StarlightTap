@@ -24,8 +24,10 @@ public static class VibelabExport
         // 对齐旧版 build48：OptimizeSize 减少代码量；stripping 保持 Low 规避 linker OOM
         PlayerSettings.SetIl2CppCodeGeneration(NamedBuildTarget.Android, Il2CppCodeGeneration.OptimizeSize);
 
-        // Android 图形 API：交给自动选择（PICO OS 6 的 XR 运行时强依赖 Vulkan，强制 GLES3 会导致系统服务崩溃）
-        PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, true);
+        // Android 图形 API：强制 OpenGLES3（Unity 6 必须先关自动选择，否则 SetGraphicsAPIs 被忽略）
+        // 实测 GLES3 强制版在本机模拟器可用，画面正常显示
+        PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, false);
+        PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { UnityEngine.Rendering.GraphicsDeviceType.OpenGLES3 });
 
         // 显式注册本机 JDK/SDK/NDK（模块未完整注册时手动指定）
         string player = @"D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer";
