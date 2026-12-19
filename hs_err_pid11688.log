@@ -1,0 +1,232 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes. Error detail: AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=11688, tid=20976
+#
+# JRE version:  (17.0.21.1+2) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.21.1+2, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: 
+
+Host: AMD Ryzen 7 PRO 5850U with Radeon Graphics     , 16 cores, 23G,  Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
+Time: Sat Dec 19 09:59:46 2026  Windows 10 , 64 bit Build 19041 (10.0.19041.5915) elapsed time: 0.012212 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000021caed34d70):  JavaThread "Unknown thread" [_thread_in_vm, id=20976, stack(0x0000006de4e00000,0x0000006de4f00000)]
+
+Stack: [0x0000006de4e00000,0x0000006de4f00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x688aa9]
+V  [jvm.dll+0x83e665]
+V  [jvm.dll+0x8400de]
+V  [jvm.dll+0x840763]
+V  [jvm.dll+0x248b8f]
+V  [jvm.dll+0xa7c77]
+V  [jvm.dll+0x2e9483]
+V  [jvm.dll+0x2e0f8f]
+V  [jvm.dll+0x81152b]
+V  [jvm.dll+0x36e781]
+V  [jvm.dll+0x7f00d5]
+V  [jvm.dll+0x3f436b]
+V  [jvm.dll+0x3f5e51]
+C  [jli.dll+0x52dc]
+C  [ucrtbase.dll+0x21bb2]
+C  [KERNEL32.DLL+0x17374]
+C  [ntdll.dll+0x4cc91]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffc0be5cf98, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x0000021caedbf7a0 GCTaskThread "GC Thread#0" [stack: 0x0000006de4f00000,0x0000006de5000000] [id=26132]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffc0b60e170]
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000021caed32240] Heap_lock - owner thread: 0x0000021caed34d70
+
+Heap address: 0x0000000682c00000, size: 6100 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+Heap:
+ garbage-first heap   total 0K, used 0K [0x0000000682c00000, 0x0000000800000000)
+  region size 4096K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffc0ba020e9]
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.008 Loaded shared library D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7065c0000 - 0x00007ff7065ce000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe
+0x00007ffd2c570000 - 0x00007ffd2c768000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007ffd2b450000 - 0x00007ffd2b512000 	C:\Windows\System32\KERNEL32.DLL
+0x00007ffd29d00000 - 0x00007ffd29ff6000 	C:\Windows\System32\KERNELBASE.dll
+0x00007ffd2a160000 - 0x00007ffd2a260000 	C:\Windows\System32\ucrtbase.dll
+0x00007ffd16500000 - 0x00007ffd16518000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\jli.dll
+0x00007ffd164e0000 - 0x00007ffd164fe000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\VCRUNTIME140.dll
+0x00007ffd2bdb0000 - 0x00007ffd2bf51000 	C:\Windows\System32\USER32.dll
+0x00007ffd2a440000 - 0x00007ffd2a462000 	C:\Windows\System32\win32u.dll
+0x00007ffd17b30000 - 0x00007ffd17dcb000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256\COMCTL32.dll
+0x00007ffd2c170000 - 0x00007ffd2c19b000 	C:\Windows\System32\GDI32.dll
+0x00007ffd2b520000 - 0x00007ffd2b5be000 	C:\Windows\System32\msvcrt.dll
+0x00007ffd2a290000 - 0x00007ffd2a3a9000 	C:\Windows\System32\gdi32full.dll
+0x00007ffd2a4f0000 - 0x00007ffd2a58d000 	C:\Windows\System32\msvcp_win.dll
+0x00007ffd2b5d0000 - 0x00007ffd2b5ff000 	C:\Windows\System32\IMM32.DLL
+0x0000000060fa0000 - 0x0000000060fad000 	C:\Program Files (x86)\360\360Safe\safemon\SafeWrapper.dll
+0x00007ffd2c3c0000 - 0x00007ffd2c471000 	C:\Windows\System32\ADVAPI32.dll
+0x00007ffd2b050000 - 0x00007ffd2b0ef000 	C:\Windows\System32\sechost.dll
+0x00007ffd2a6e0000 - 0x00007ffd2a800000 	C:\Windows\System32\RPCRT4.dll
+0x00007ffd2a260000 - 0x00007ffd2a287000 	C:\Windows\System32\bcrypt.dll
+0x00007ffd28240000 - 0x00007ffd28345000 	C:\Program Files (x86)\360\360Safe\safemon\libzdtp64.dll
+0x00007ffd2a800000 - 0x00007ffd2af70000 	C:\Windows\System32\SHELL32.dll
+0x00007ffd2a680000 - 0x00007ffd2a6db000 	C:\Windows\System32\SHLWAPI.dll
+0x00007ffd29710000 - 0x00007ffd2971a000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007ffd164d0000 - 0x00007ffd164dc000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\vcruntime140_1.dll
+0x00007ffc0bfa0000 - 0x00007ffc0c02d000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\msvcp140.dll
+0x00007ffc0b320000 - 0x00007ffc0bf91000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\server\jvm.dll
+0x00007ffd2bd30000 - 0x00007ffd2bd9b000 	C:\Windows\System32\WS2_32.dll
+0x00007ffd29040000 - 0x00007ffd2908b000 	C:\Windows\SYSTEM32\POWRPROF.dll
+0x00007ffd1d2e0000 - 0x00007ffd1d307000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007ffd28f40000 - 0x00007ffd28f52000 	C:\Windows\SYSTEM32\UMPDC.dll
+0x00007ffd28350000 - 0x00007ffd28362000 	C:\Windows\SYSTEM32\kernel.appcore.dll
+0x00007ffd15740000 - 0x00007ffd1574a000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\jimage.dll
+0x00007ffd27450000 - 0x00007ffd27651000 	C:\Windows\SYSTEM32\DBGHELP.DLL
+0x00007ffcf0df0000 - 0x00007ffcf0e24000 	C:\Windows\SYSTEM32\dbgcore.DLL
+0x00007ffd2a3b0000 - 0x00007ffd2a432000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007ffd15710000 - 0x00007ffd15735000 	D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin;C:\Windows\SYSTEM32;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256;C:\Program Files (x86)\360\360Safe\safemon;D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\server
+
+VM Arguments:
+java_command: <unknown>
+java_class_path (initial): <not set>
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 12                                        {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 13                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 4194304                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 402653184                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 6396313600                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 4194304                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 7602480                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122027880                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122027880                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 6396313600                             {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=D:\15.7.4\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK
+PATH=D:\Program\Python\Scripts\;D:\Program\Python\;path=D:\Program\Python\Scripts\;D:\Program\Python\;path=D:\Program\Python\Scripts\;D:\Program\Python\;path=C:\Windows\System32;F:\X64_193000\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\admin\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3\bin;C:\Users\admin\.dotnet\tools;C:\Users\admin\AppData\Local\Programs\Windsurf\bin;C:\Users\admin\AppData\Local\Programs\Ollama;C:\Users\admin\.lmstudio\bin;D:\yinhaisoftnew;d:\Tencent\微信web开发者工具\dll;C:\Program Files\Go\bin;C:\Program Files\nodejs\;C:\Program Files\Redis\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\WSL\;F:\X64_193000\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\admin\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3\bin;C:\Users\admin\.dotnet\tools;C:\Users\admin\AppData\Local\Programs\Windsurf\bin;C:\Users\admin\AppData\Local\Programs\Ollama;C:\Users\admin\.lmstudio\bin;D:\yinhaisoftnew;d:\Tencent\微信web开发者工具\dll;C:\Program Files\Go\bin;C:\Program Files\nodejs\;C:\Program Files\Redis\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\WSL\;F:\X64_193000\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\admin\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3\bin;C:\Users\admin\.dotnet\tools;C:\Users\admin\AppData\Local\Programs\Windsurf\bin;C:\Users\admin\AppData\Local\Programs\Ollama;C:\Users\admin\.lmstudio\bin;D:\yinhaisoftnew;d:\Tencent\微信web开发者工具\dll;C:\Program Files\Go\bin;C:\Program Files\nodejs\;C:\Program Files\Redis\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\WSL\;C:\Users\admin\.scala-cli\bin;C:\Users\admin\.jdks\jdk-18.0.2.1+1\bin;C:\Users\admin\AppData\Local\Programs\Python\Launcher\;f:\Programs\Trae CN\bin;C:\Users\admin\AppData\Local\pnpm;C:\Users\admin\AppData\Local\jdk-11.0.2\bin;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3\bin;C:\Users\admin\.dotnet\tools;C:\Users\admin\AppData\Local\Programs\Windsurf\bin;C:\Users\admin\AppData\Local\Programs\Ollama;C:\Users\admin\.lmstudio\bin;C:\Users\admin\go\bin;f:\Qoder\bin;C:\Users\admin\.bun\bin;C:\Users\admin\AppData\Roaming\npm;d:\CatPawAI\bin;C:\Users\admin\.openclaw-autoclaw\bin;D:\huawei\DevEco Studio\bin;C:\Users\admin\.atc\bin;C:\Program Files\Tuanjie\Tuanjie AI\Tuanjie Cowork\cli\bin\win32-x64;C:\Program Files\Tuanjie\Tuanjie AI\Tuanjie Cowork;C:\Program Files\Tuanjie\Tuanjie AI\Tuanjie Cowork\app\resource\core\bin\win32-x64;C:\Program Files\Tuanjie\Tuanjie AI\Tuanjie Cowork\hub
+USERNAME=admin
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+TMP=C:\Users\admin\AppData\Local\Temp
+TEMP=C:\Users\admin\AppData\Local\Temp
+
+
+
+Periodic native trim disabled
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
+OS uptime: 0 days 1:41 hours
+Hyper-V role detected
+
+CPU: total 16 (initial active 16) (16 cores per cpu, 2 threads per core) family 25 model 80 stepping 0 microcode 0x0, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4a, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, hv
+Processor Information for all 16 processors :
+  Max Mhz: 1901, Current Mhz: 1901, Mhz Limit: 1901
+
+Memory: 4k page, system-wide physical 24398M (2578M free)
+TotalPageFile size 28198M (AvailPageFile size 5M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 57M, peak: 58M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.21.1+2) for windows-amd64 JRE (17.0.21.1+2), built on Nov 18 2026 00:32:11 by "admin" with MS VC++ 17.12 (VS2022)
+
+END.

@@ -79,7 +79,10 @@ public static class PicoPlayCapture
             if (best != null)
             {
                 best.clearFlags = CameraClearFlags.Skybox;
+#if !UNITY_6000_0_OR_NEWER
+                // Unity 6 移除了 legacy VR 模块（com.unity.modules.vr）与 Camera.stereoTargetEye。
                 best.stereoTargetEye = StereoTargetEyeMask.None;
+#endif
             }
             if (!Directory.Exists(WorkDir)) Directory.CreateDirectory(WorkDir);
             SessionState.SetFloat(KT0, (float)now);

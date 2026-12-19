@@ -150,7 +150,9 @@ public static class ApkBuildScript
         PlayerSettings.Android.bundleVersionCode = 1;
         PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.myvr.cockpit");
         PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel29;
-        PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevel33;   // SDK已装33/34/35，32未装
+        // Unity 6 / PICO VibeLab 要求 targetSdk 为 35 或 36（Unity 6000.x 默认导出 36）。
+        // 用 Auto 让编辑器按自带 SDK 选最高版本，避免在 Unity 6 上被降到 33。
+        PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
         // PICO SDK 强制要求 IL2CPP + ARM64（Mono 会被 PXR 验证拒绝）
         PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
         PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;   // PICO 为 ARM64
@@ -166,7 +168,7 @@ public static class ApkBuildScript
         // 关键修复：Vulkan 在很多手机/模拟器上有驱动 bug，会导致整个画面黑屏。
         // 强制用 OpenGL ES 3（兼容性最好），确保任何设备都能渲染出画面。
         PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { GraphicsDeviceType.OpenGLES3 });
-        L("已配置: 包名=com.myvr.cockpit 版本=0.1(1) ARM64 MinSDK29 TargetSDK33 OpenGLES3 debug签名");
+        L("已配置: 包名=com.myvr.cockpit 版本=0.1(1) ARM64 MinSDK29 TargetSDK=Auto(Unity6默认36) OpenGLES3 debug签名");
 
         // 2) 构建场景列表（当前场景列表为空，必须补上主场景）
         if (!File.Exists(Path.Combine(Directory.GetCurrentDirectory(), Scene)))
